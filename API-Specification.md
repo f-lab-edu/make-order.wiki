@@ -52,7 +52,7 @@
   - 회원이 작성한 리뷰 목록 조회
 
 ### 리뷰 조회
-- `GET /reviews/{reviewId}
+- `GET /reviews/{reviewId}`
 - 특정 리뷰 상세 조회
 
 ## Order
