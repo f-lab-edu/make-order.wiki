@@ -164,10 +164,11 @@
 - `POST /orders/payments`
 - 결제 완료 시
 - REQUEST
+  - `methodCd` (C00 : 신용카드, P00 : 카카오페이, P01 : 네이버페이, P02 : 페이코)
 ```json
 {
     "orderId": 1,
-    "methodCd": "P01",  // C00 : 신용카드, P00 : 카카오페이, P01 : 네이버페이, P02 : 페이코
+    "methodCd": "P01",
     "paymentPrice": 474660
 }
 ```
